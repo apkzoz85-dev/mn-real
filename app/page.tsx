@@ -5,9 +5,9 @@ import { useEffect, useRef, useState } from "react";
 /* ============================================================
    إعدادات أساسية — عدّل قبل الرفع
    ============================================================ */
-const PHONE = "01001050018";
-const PHONE_INTL = "+201001050018";
-const WA_NUM = "201001050018";
+const PHONE = "01214441938";
+const PHONE_INTL = "+201214441938";
+const WA_NUM = "201214441938";
 const waLink = (msg: string) =>
   `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
 const WA_DEFAULT = waLink(
